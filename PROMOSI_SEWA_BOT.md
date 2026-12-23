@@ -1,4 +1,4 @@
-# Sewa FUSIONIFY BOT v8.33.1 — Auto Order Telegram
+# Sewa FUSIONIFY BOT v8.34.1 — Auto Order Telegram
 
 <div align="center">
 
@@ -23,12 +23,12 @@ Kelola produk, pembayaran, pengiriman, promosi, dan laporan penjualan dalam satu
 | | |
 |:---|:---|
 | 🚀 **Dikembangkan sejak** | 26 November 2025 |
-| 🏷️ **Versi saat ini** | v8.33.1 |
+| 🏷️ **Versi saat ini** | v8.34.1 |
 | 🤝 **Tenant aktif tercatat** | 5–20 instance |
-| 💳 **Integrasi pembayaran** | 18 |
+| 💳 **Integrasi pembayaran** | 17 |
 | 🌏 **Cakupan pasar** | Indonesia, Malaysia, India, dan Global |
 | 🌐 **Bahasa bot** | 8 bahasa |
-| 🌐 **Bahasa admin panel** | 7 bahasa |
+| 🌐 **Bahasa admin panel** | 8 bahasa |
 | 💱 **Mata uang utama** | IDR, MYR, INR, atau USD |
 | 🖥️ **Admin panel** | Termasuk dalam paket sewa |
 | 🔄 **Pengembangan** | Aktif diperbarui |
@@ -53,6 +53,7 @@ Customer dapat memilih produk, membayar, dan menerima pesanan langsung melalui T
 - ⚡ **Auto order 24 jam** — transaksi tetap berjalan meskipun admin sedang offline
 - 💳 **Banyak pilihan pembayaran** — sesuaikan gateway dengan negara dan akun merchant
 - 📦 **Auto delivery** — produk digital dikirim setelah pembayaran terkonfirmasi
+- 🗂️ **Catatan Stok Akun (opsional)** — catat batch & masa aktif akun, akun kedaluwarsa tidak ikut terjual, peringatan Telegram, unduh/impor CSV, dan ganti garansi
 - 📁 **File ZIP/CSV otomatis** — gunakan satu file untuk semua pembeli atau file unik per pesanan
 - 🖥️ **Admin panel lengkap** — kelola operasional tanpa mengedit kode
 - 🌐 **Checkout website opsional** — website milikmu dapat memakai stok Bot, membuat tagihan QRIS, dan memberi link klaim sekali pakai

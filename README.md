@@ -6,6 +6,8 @@
 
 **FUSIONIFY BOT v8.34.1**
 
+> Release pending: penyesuaian ikon per bagian toko (katalog/custom layout struktural, checkout/QR, status, notifikasi label) sedang direview lokal; belum mencakup semua jenis pesan Telegram dan belum deploy.
+
 <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&size=22&duration=2600&pause=900&color=26A5E4&center=true&vCenter=true&width=760&lines=Tokomu+tetap+berjualan+saat+kamu+offline;Pembayaran+lebih+praktis+langsung+di+Telegram;Produk+digital+dikirim+secara+otomatis;Kelola+semuanya+dari+satu+admin+panel" alt="Animasi manfaat FUSIONIFY BOT">
 
 Kelola produk, pembayaran, pengiriman, promosi, dan laporan penjualan melalui Telegram dan satu admin panel.
@@ -55,29 +57,11 @@ Jumlah transaksi publik, screenshot tenant, dan testimoni tidak ditampilkan sebe
 
 ## Yang Terbaru
 
-### Petunjuk Pesanan Manual Lebih Tepat Sasaran
-
-Saat menambah atau mengedit produk manual, penjual bisa menulis petunjuk khusus untuk pembeli secara terpisah dari catatan internal admin. Petunjuk pembeli muncul sebelum pembeli mengirim data yang diminta. Tersedia pilihan meminta password akun bila memang diperlukan, serta catatan toko yang dikirim setelah pesanan manual selesai.
-
-### Admin Panel Lebih Mudah untuk Pemula
-
-Menu harian kini lebih ringkas, sedangkan alat teknis tersimpan di bagian Lanjutan. Panduan hari pertama membantu menyiapkan logo, tampilan, pembayaran, produk, stok, uji pembelian, dan notifikasi. Saat mengatur tampilan bot, pemilik toko bisa mulai dari sambutan dan menu atau langsung menuju bagian lain, dengan petunjuk singkat dan contoh yang sesuai sebelum menyimpan. Panduan Cara Order dan Jaminan juga dapat dicoba langsung di Telegram pribadi terlebih dahulu; contoh nominal sambutan mengikuti pilihan bahasa, sementara perubahan menu yang belum disimpan tidak hilang saat pindah bagian. Form Qiospay langsung terbuka dengan panduan pengisian sederhana; saat pertama disimpan, kunci API wajib diisi agar pengaturan tidak tersimpan setengah lengkap. Konfirmasi pesanan serta penggantian stok menampilkan dampaknya sebelum diproses.
-
-### Aktivitas Mencurigakan Lebih Mudah Diketahui
-
-Percobaan masuk berulang, akses area privat tanpa izin, pemindaian alamat sensitif, callback pembayaran yang ditolak, dan spam bot kini dirangkum di Riwayat keamanan. Risiko tinggi juga dapat memberi peringatan ke admin tanpa memenuhi panel dengan request gagal biasa.
-
-### Log Operasional Lebih Aman
-
-Informasi rahasia bot kini otomatis disensor dari log operasional. Tampilan sambutan juga dibuat konsisten antara pratinjau Admin dan pesan Telegram.
-
-### Pilihan Pembayaran Tetap Terawat
-
-Metode pembayaran yang layanannya berhenti telah dikeluarkan dari pilihan toko, sehingga pembeli hanya melihat metode yang masih didukung.
-
-### Pesanan Manual Lebih Jelas dan Aman
-
-Pemilik toko bisa meminta email dan password sementara sesuai kebutuhan produk, memberi petunjuk sebelum pembeli mengirim data, serta mengatur satu catatan purnajual yang otomatis berlaku untuk semua produk manual. Syarat produk dan catatan toko dikirim terpisah agar lebih mudah dibaca.
+- **Catatan Stok Akun per batch & masa aktif (uji lokal):** penjual akun digital bisa mencatat batch dan masa aktif stok, mencegah akun kedaluwarsa ikut terjual, mendapat peringatan Telegram sebelum stok habis/kedaluwarsa, unduh/impor CSV, serta ganti akun garansi langsung dari panel.
+- **Notif channel pesanan manual mirip penjualan baru (uji lokal):** saat admin menandai order manual selesai, channel toko menampilkan kartu penjualan yang sama gaya produk otomatis — tetap jelas bertanda pesanan manual.
+- **Order diproses admin bisa minta data bebas (uji lokal):** selain email/HP/username, admin bisa centang **Lainnya** dan tulis sendiri nama datanya (mis. UID game) — pembeli mengisi sesuai label itu.
+- **Stok link bisa dibuka langsung (uji lokal):** kalau isi produk digital berupa tautan (mis. invite grup/channel), pembeli dapat tombol **Buka Sekarang** — tidak perlu salin-tempel teks di kotak kode.
+- **PPOB lebih aman dari order dobel (uji lokal):** nomor yang masih diproses bisa dikunci, admin bisa menahan nomor saat proses manual, status dilanjutkan setelah bot restart, dan pembeli bisa bagikan bukti order sukses. Default kunci mati sampai dinyalakan.
 
 ## Kenapa Memilih FUSIONIFY BOT?
 
